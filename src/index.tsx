@@ -20,7 +20,7 @@ app.get('/example', (c) => {
     'fmz-text501':
       '「社会の各個人及び各機関が、この世界人権宣言を常に念頭に置きながら、加盟国自身の人民の間にも、また、…」',
   }
-  c.set('headTitle', '(dev) 推し台詞 送信完了 | 幻水総選挙2025')
+  c.set('headTitle', '(dev) 推し台詞 送信完了 | 幻水総選挙2026')
 
   return c.render(<PostComplete splittedPostData={exampleSplittedPostData} />)
 })
@@ -28,7 +28,7 @@ app.get('/example', (c) => {
 app.post('/', async (c) => {
   const postData = await c.req.text()
   const splittedPostData = parseFormData(postData)
-  c.set('headTitle', '推し台詞 送信完了 | 幻水総選挙2025')
+  c.set('headTitle', '推し台詞 送信完了 | 幻水総選挙2026')
 
   return c.render(<PostComplete splittedPostData={splittedPostData} />)
 })

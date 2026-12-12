@@ -5,7 +5,7 @@ type Props = {
 const PostComplete = ({ splittedPostData }: Props) => {
   const TEXTAREA_ROWS = 8
 
-  // NOTE: 2025年のキー名
+  // NOTE: 2026年のキー名
   // -  フォームID(必ず送信)  fmz-fid
   // 2  キャラクター名  fmz-text294
   // 3  推し台詞  fmz-text501
@@ -19,7 +19,7 @@ const PostComplete = ({ splittedPostData }: Props) => {
   const webpageUrl = 'https://election.suikoden.info/event/quote/'
 
   const targetText = () => {
-    return `幻水総選挙2025 ${hashtag} に応募しました！
+    return `幻水総選挙2026 ${hashtag} に応募しました！
 
 ${characterName}
 ${favoriteQuote}
@@ -38,7 +38,7 @@ ${webpageUrl}`
               target="_blank"
               rel="noopener"
             >
-              幻水総選挙2025
+              幻水総選挙2026
             </a>
           </h1>
           <h2>応募完了</h2>
@@ -90,13 +90,13 @@ ${webpageUrl}`
               target="_blank"
               rel="noopener"
             >
-              幻水総選挙2025 Webサイト
+              幻水総選挙2026 Webサイト
             </a>
             <i class="fa-solid fa-arrow-up-right-from-square"></i>
           </div>
           <div>
             <a href="https://x.com/gensosenkyo" target="_blank" rel="noopener">
-              幻水総選挙 X（旧Twitter）
+              幻水総選挙 X
             </a>
             <i class="fa-solid fa-arrow-up-right-from-square"></i>
           </div>
