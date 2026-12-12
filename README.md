@@ -1,5 +1,12 @@
 # 「推し台詞」を X へ Post する Webアプリケーション 2026
 
+## デプロイ
+
+```sh
+$ pnpm build
+$ wrangler deploy
+```
+
 ## 開発サーバの起動
 
 ```sh
